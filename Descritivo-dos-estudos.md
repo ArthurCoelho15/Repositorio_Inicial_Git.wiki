@@ -1,5 +1,7 @@
 # Comandos Git 💻
 
+<!-- pra botar emogi é Windows + . -->
+
 1. git init 
     - Inicia um novo repositório git na pasta atual
 
